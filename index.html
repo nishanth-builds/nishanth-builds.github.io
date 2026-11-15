@@ -146,6 +146,12 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2.5rem 0}
   footer{display:none}
 }
 
+/* projects */
+.proj{max-width:820px;margin:0 auto}
+.proj .links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+@media (max-width:480px){.proj .links{flex-direction:column;align-items:stretch}.proj .links .btn{text-align:center}}
+@media print{.proj .links{display:none}}
+
 /* recruiter additions */
 .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:40;background:linear-gradient(90deg,var(--brand),var(--brand2));transform-origin:0 50%;transform:scaleX(0)}
 .glance{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:20px;background:var(--surface);overflow:hidden}
@@ -275,7 +281,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2.5rem 0}
 <header class="topbar" id="topbar"><div class="bar-in">
   <a class="brand" href="#top"><i>N</i><span>Nishanth</span></a>
   <nav id="menu" aria-label="Main"><ul>
-    <li><a href="#experience">Experience</a></li><li><a href="#bring">Strengths</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#bring">Strengths</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li>
   </ul></nav>
   <a class="hire" href="#contact">Contact</a>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
@@ -326,6 +332,20 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2.5rem 0}
           <p>Built a full-stack hotel booking website with search, booking and user authentication.</p>
           <ul class="chips"><li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li></ul>
         </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="title"><h2>Projects</h2><p>Things I have built on my own.</p></div>
+    <div class="card proj">
+      <h3>ShiftDesk</h3>
+      <div class="co">Employee shift tracking web app</div>
+      <p>Check-in with webcam photo, daily KPI reports and an admin dashboard, using Google Sheets as the backend.</p>
+      <ul class="chips"><li>React</li><li>Vite</li><li>Google Apps Script</li></ul>
+      <div class="links">
+        <a class="btn primary" href="https://nishanth-builds.github.io/shiftdesk/" target="_blank" rel="noopener noreferrer">Live demo</a>
+        <a class="btn" href="https://github.com/nishanth-builds/shiftdesk" target="_blank" rel="noopener noreferrer">View code</a>
       </div>
     </div>
   </div></section>
