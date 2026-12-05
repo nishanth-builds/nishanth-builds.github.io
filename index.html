@@ -148,6 +148,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2.5rem 0}
 
 /* projects */
 .proj{max-width:820px;margin:0 auto}
+.proj + .proj{margin-top:1.5rem}
 .proj .links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
 @media (max-width:480px){.proj .links{flex-direction:column;align-items:stretch}.proj .links .btn{text-align:center}}
 @media print{.proj .links{display:none}}
@@ -338,6 +339,16 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2.5rem 0}
 
   <section id="projects"><div class="wrap">
     <div class="title"><h2>Projects</h2><p>Things I have built on my own.</p></div>
+    <div class="card proj">
+      <h3>NOVIQ</h3>
+      <div class="co">Headphone store, MERN stack</div>
+      <p>Scroll-animated storefront with a six-colour headphone lineup, cart, Razorpay payments and free listening-session booking, backed by an Express and MongoDB API.</p>
+      <ul class="chips"><li>MongoDB</li><li>Express.js</li><li>React</li><li>Node.js</li><li>Razorpay</li><li>Netlify</li></ul>
+      <div class="links">
+        <a class="btn primary" href="https://noviq-headphones.netlify.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+        <a class="btn" href="https://github.com/nishanth-builds/noviq" target="_blank" rel="noopener noreferrer">View code</a>
+      </div>
+    </div>
     <div class="card proj">
       <h3>ShiftDesk</h3>
       <div class="co">Employee shift tracking web app</div>
